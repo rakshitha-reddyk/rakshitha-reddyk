@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200" fill="none" role="img" aria-label="CodeMentor AI project card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="580" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1D"/>
+      <stop offset="100%" stop-color="#11102B"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="85%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes barGrow { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+      .pdot { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+    <clipPath id="c"><rect width="580" height="200" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="580" height="200" fill="url(#bg)"/>
+    <rect width="580" height="200" fill="url(#spot)"/>
+    <rect x="0" y="0" width="580" height="3.5" fill="url(#bar)"/>
+
+    <!-- Custom animated mini illustration -->
+    
+    <g opacity="0.6">
+      <rect x="466" y="64" width="84" height="54" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <line x1="478" y1="78" x2="520" y2="78" stroke="#38BDF8" stroke-width="3" stroke-linecap="round">
+        <animate attributeName="x2" values="500;534;500" dur="2.8s" repeatCount="indefinite"/>
+      </line>
+      <line x1="478" y1="91" x2="536" y2="91" stroke="#A855F7" stroke-width="3" stroke-linecap="round">
+        <animate attributeName="x2" values="536;496;536" dur="3.1s" repeatCount="indefinite"/>
+      </line>
+      <line x1="478" y1="104" x2="512" y2="104" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="539" cy="67" r="4.5" fill="#22D3EE" class="pdot"/>
+    </g>
+
+    <!-- Status Badge -->
+    <rect x="464.0" y="20" width="92.0" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="510.0" y="36" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">LIVE DEMO</text>
+
+    <!-- Title & description -->
+    <text x="24" y="42" class="sans" font-size="22" font-weight="800" fill="#F8FAFC">CodeMentor AI</text>
+    <text x="24" y="76" class="sans" font-size="13.5" fill="#CBD5E1">AI-powered coding education platform with personalized learning</text>
+    <text x="24" y="98" class="sans" font-size="13.5" fill="#94A3B8">paths, interactive challenges, and real-time progress tracking.</text>
+
+    <!-- Subtle divider -->
+    <line x1="24" y1="132" x2="556" y2="132" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Tech pills -->
+    <rect x="24.0" y="152" width="98.0" height="24" rx="12" fill="#0B1224" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="73.0" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">TypeScript</text><rect x="130.0" y="152" width="60.0" height="24" rx="12" fill="#0B1224" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="160.0" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">React</text><rect x="198.0" y="152" width="75.2" height="24" rx="12" fill="#0B1224" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="235.6" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">Next.js</text><rect x="281.2" y="152" width="113.2" height="24" rx="12" fill="#0B1224" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="337.8" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">Tailwind CSS</text>
+
+    <!-- Border -->
+    <rect x="0.75" y="0.75" width="578.5" height="198.5" rx="15.5" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.4"/>
+  </g>
+</svg>

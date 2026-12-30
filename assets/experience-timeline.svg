@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-label="Experience, Achievements, and Certifications Timeline">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0E0B22"/>
+    </linearGradient>
+    <linearGradient id="vline" x1="0" y1="0" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes ping { 0% { r: 6; opacity: 0.9; } 100% { r: 14; opacity: 0; } }
+      .ping1 { animation: ping 2.6s ease-out infinite; }
+      .ping2 { animation: ping 2.6s ease-out infinite 1.3s; }
+    </style>
+  </defs>
+
+  <!-- Left Column: Professional Experience -->
+  <g transform="translate(10, 6)">
+    <rect width="582" height="408" rx="18" fill="url(#panelBg)" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.3"/>
+    <text x="28" y="42" class="mono" font-size="13" font-weight="700" fill="#38BDF8" letter-spacing="1.8">💼  EXPERIENCE</text>
+    <line x1="28" y1="58" x2="554" y2="58" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Vertical timeline rail -->
+    <line x1="42" y1="92" x2="42" y2="352" stroke="url(#vline)" stroke-width="2" stroke-opacity="0.65"/>
+
+    <!-- Node 1: Yubnian -->
+    <circle class="ping1" cx="42" cy="108" r="6" fill="none" stroke="#22D3EE" stroke-width="1.8"/>
+    <circle cx="42" cy="108" r="6" fill="#22D3EE"/>
+    <g transform="translate(66, 80)">
+      <rect width="490" height="136" rx="12" fill="#0F172A" fill-opacity="0.92" stroke="#22D3EE" stroke-opacity="0.32" stroke-width="1"/>
+      <rect x="336" y="14" width="138" height="24" rx="12" fill="#0B2530" stroke="#22D3EE" stroke-opacity="0.5"/>
+      <text x="405" y="30" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#67E8F9">May 2026 – Jun 2026</text>
+      <text x="18" y="31" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Full-Stack Development Intern</text>
+      <text x="18" y="54" class="sans" font-size="13.5" font-weight="600" fill="#38BDF8">Yubhian Technologies LLP</text>
+      <text x="18" y="80" class="sans" font-size="12.5" fill="#CBD5E1">• Frontend &amp; backend web apps with responsive UI and APIs</text>
+      <text x="18" y="102" class="sans" font-size="12.5" fill="#CBD5E1">• Debugging, testing, database management &amp; optimization</text>
+      <text x="18" y="122" class="mono" font-size="10.5" fill="#94A3B8">Web Apps  •  REST APIs  •  Databases  •  Performance</text>
+    </g>
+
+    <!-- Node 2: Springer Capital -->
+    <circle class="ping2" cx="42" cy="264" r="6" fill="none" stroke="#A855F7" stroke-width="1.8"/>
+    <circle cx="42" cy="264" r="6" fill="#A855F7"/>
+    <g transform="translate(66, 236)">
+      <rect width="490" height="144" rx="12" fill="#0F172A" fill-opacity="0.92" stroke="#A855F7" stroke-opacity="0.32" stroke-width="1"/>
+      <rect x="336" y="14" width="138" height="24" rx="12" fill="#1E1138" stroke="#A855F7" stroke-opacity="0.5"/>
+      <text x="405" y="30" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#D8B4FE">Jan 2026 – Apr 2026</text>
+      <text x="18" y="31" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Frontend Developer Intern</text>
+      <text x="18" y="54" class="sans" font-size="13.5" font-weight="600" fill="#C084FC">Springer Capital</text>
+      <text x="18" y="80" class="sans" font-size="12.5" fill="#CBD5E1">• Built responsive dashboards using React, HTML, CSS &amp; JS</text>
+      <text x="18" y="102" class="sans" font-size="12.5" fill="#CBD5E1">• Reusable UI components &amp; migrated static pages to Next.js</text>
+      <text x="18" y="124" class="mono" font-size="10.5" fill="#94A3B8">React.js  •  Next.js  •  JavaScript  •  UI/UX Consistency</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Achievements & Certifications -->
+  <g transform="translate(608, 6)">
+    <rect width="582" height="408" rx="18" fill="url(#panelBg)" stroke="#A855F7" stroke-opacity="0.30" stroke-width="1.3"/>
+    <text x="28" y="42" class="mono" font-size="13" font-weight="700" fill="#C084FC" letter-spacing="1.8">🏆  ACHIEVEMENTS &amp; CERTIFICATIONS</text>
+    <line x1="28" y1="58" x2="554" y2="58" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Achievement 1: SIH 2026 -->
+    <g transform="translate(26, 78)">
+      <rect width="530" height="74" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="5" height="74" rx="2.5" fill="#38BDF8"/>
+      <text x="22" y="29" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">🥇  Winner — Smart India Hackathon (SIH) 2026 Internal</text>
+      <text x="22" y="52" class="sans" font-size="12.5" fill="#CBD5E1">1st Place for <tspan fill="#7DD3FC" font-weight="600">PALASH-Setu</tspan> at the institutional selection hackathon</text>
+      <text x="510" y="29" text-anchor="end" class="mono" font-size="11" fill="#38BDF8">2026</text>
+    </g>
+
+    <!-- Achievement 2: AI-Thon 2025 -->
+    <g transform="translate(26, 166)">
+      <rect width="530" height="74" rx="12" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="5" height="74" rx="2.5" fill="#A855F7"/>
+      <text x="22" y="29" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">🏆  First Place — AI-Thon 2025 (Talentio, MRV)</text>
+      <text x="22" y="52" class="sans" font-size="12.5" fill="#CBD5E1">Won intercollegiate AI hackathon for technical problem-solving</text>
+      <text x="510" y="29" text-anchor="end" class="mono" font-size="11" fill="#C084FC">Sep 2025</text>
+    </g>
+
+    <!-- Certifications Header -->
+    <text x="28" y="274" class="mono" font-size="11.5" font-weight="700" fill="#22D3EE" letter-spacing="1.6">VERIFIED CERTIFICATIONS</text>
+
+    <!-- Cert 1 -->
+    <g transform="translate(26, 286)">
+      <rect width="530" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="16" cy="16" r="4" fill="#22D3EE"/>
+      <text x="30" y="20" class="sans" font-size="12.5" fill="#E2E8F0"><tspan font-weight="700">Employment Communication</tspan> — NPTEL, IIT Kharagpur <tspan fill="#67E8F9">(Elite, Top 5%)</tspan></text>
+    </g>
+
+    <!-- Cert 2 -->
+    <g transform="translate(26, 326)">
+      <rect width="530" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="16" cy="16" r="4" fill="#38BDF8"/>
+      <text x="30" y="20" class="sans" font-size="12.5" fill="#E2E8F0"><tspan font-weight="700">TCS iON Career Edge</tspan> — Young Professional (TCS iON)</text>
+    </g>
+
+    <!-- Cert 3 -->
+    <g transform="translate(26, 366)">
+      <rect width="530" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="16" cy="16" r="4" fill="#A855F7"/>
+      <text x="30" y="20" class="sans" font-size="12.5" fill="#E2E8F0"><tspan font-weight="700">AI Tools Workshop (Prompt Engineering)</tspan> — Be10x</text>
+    </g>
+  </g>
+</svg>

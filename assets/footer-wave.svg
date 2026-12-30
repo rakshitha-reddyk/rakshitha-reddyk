@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none" role="img" aria-label="Animated wave footer — Thanks for visiting Rakshitha Reddy K's GitHub profile">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="waveGrad3" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#F5D0FE"/>
+      <stop offset="100%" stop-color="#CFFAFE"/>
+    </linearGradient>
+    <clipPath id="fc"><rect width="1200" height="180" rx="18"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+      .s1 { animation: twinkle 3s ease-in-out infinite; }
+      .s2 { animation: twinkle 4.1s ease-in-out infinite 1.2s; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="180" fill="#060914"/>
+
+    <!-- Animated triple sine waves -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,74 C220,30 420,118 650,72 C880,26 1040,104 1200,66 L1200,180 L0,180 Z;
+                M0,62 C260,110 460,26 700,80 C930,122 1060,34 1200,72 L1200,180 L0,180 Z;
+                M0,74 C220,30 420,118 650,72 C880,26 1040,104 1200,66 L1200,180 L0,180 Z"/>
+    </path>
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,96 C240,132 460,54 720,98 C960,138 1090,62 1200,90 L1200,180 L0,180 Z;
+                M0,86 C200,52 490,128 740,86 C980,48 1090,124 1200,84 L1200,180 L0,180 Z;
+                M0,96 C240,132 460,54 720,98 C960,138 1090,62 1200,90 L1200,180 L0,180 Z"/>
+    </path>
+    <path fill="url(#waveGrad3)">
+      <animate attributeName="d" dur="5.8s" repeatCount="indefinite"
+        values="M0,118 C260,88 520,146 780,116 C980,94 1110,132 1200,112 L1200,180 L0,180 Z;
+                M0,124 C290,148 520,90 790,126 C990,150 1110,98 1200,120 L1200,180 L0,180 Z;
+                M0,118 C260,88 520,146 780,116 C980,94 1110,132 1200,112 L1200,180 L0,180 Z"/>
+    </path>
+
+    <!-- Subtle star sparkles -->
+    <circle class="s1" cx="140" cy="34" r="1.6" fill="#38BDF8"/>
+    <circle class="s2" cx="320" cy="24" r="1.4" fill="#A855F7"/>
+    <circle class="s1" cx="890" cy="28" r="1.8" fill="#22D3EE"/>
+    <circle class="s2" cx="1060" cy="40" r="1.5" fill="#E2E8F0"/>
+
+    <!-- Closing message -->
+    <text x="600" y="64" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="url(#textGrad)">ALWAYS LEARNING, ALWAYS BUILDING</text>
+    <text x="600" y="152" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#F8FAFC" letter-spacing="1.2">RAKSHITHA REDDY K  •  HYDERABAD, INDIA</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="178.5" rx="17.5" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.3"/>
+  </g>
+</svg>

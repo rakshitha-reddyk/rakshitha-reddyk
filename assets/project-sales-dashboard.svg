@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200" fill="none" role="img" aria-label="Sales Dashboard project card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="580" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1D"/>
+      <stop offset="100%" stop-color="#11102B"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="85%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes barGrow { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+      .pdot { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+    <clipPath id="c"><rect width="580" height="200" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="580" height="200" fill="url(#bg)"/>
+    <rect width="580" height="200" fill="url(#spot)"/>
+    <rect x="0" y="0" width="580" height="3.5" fill="url(#bar)"/>
+
+    <!-- Custom animated mini illustration -->
+    <rect x="466" y="92" width="9" height="22" rx="2.5" fill="#38BDF8" opacity="0.75"><animate attributeName="height" values="22;32;14;22" dur="2.00s" repeatCount="indefinite"/><animate attributeName="y" values="92;82;100;92" dur="2.00s" repeatCount="indefinite"/></rect><rect x="480" y="76" width="9" height="38" rx="2.5" fill="#A855F7" opacity="0.75"><animate attributeName="height" values="38;48;30;38" dur="2.25s" repeatCount="indefinite"/><animate attributeName="y" values="76;66;84;76" dur="2.25s" repeatCount="indefinite"/></rect><rect x="494" y="84" width="9" height="30" rx="2.5" fill="#22D3EE" opacity="0.75"><animate attributeName="height" values="30;40;22;30" dur="2.50s" repeatCount="indefinite"/><animate attributeName="y" values="84;74;92;84" dur="2.50s" repeatCount="indefinite"/></rect><rect x="508" y="64" width="9" height="50" rx="2.5" fill="#38BDF8" opacity="0.75"><animate attributeName="height" values="50;60;42;50" dur="2.75s" repeatCount="indefinite"/><animate attributeName="y" values="64;54;72;64" dur="2.75s" repeatCount="indefinite"/></rect><rect x="522" y="72" width="9" height="42" rx="2.5" fill="#C084FC" opacity="0.75"><animate attributeName="height" values="42;52;34;42" dur="3.00s" repeatCount="indefinite"/><animate attributeName="y" values="72;62;80;72" dur="3.00s" repeatCount="indefinite"/></rect><rect x="536" y="86" width="9" height="28" rx="2.5" fill="#22D3EE" opacity="0.75"><animate attributeName="height" values="28;38;20;28" dur="3.25s" repeatCount="indefinite"/><animate attributeName="y" values="86;76;94;86" dur="3.25s" repeatCount="indefinite"/></rect>
+
+    <!-- Status Badge -->
+    <rect x="464.0" y="20" width="92.0" height="24" rx="12" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="510.0" y="36" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#A855F7">LIVE DEMO</text>
+
+    <!-- Title & description -->
+    <text x="24" y="42" class="sans" font-size="22" font-weight="800" fill="#F8FAFC">Sales Dashboard</text>
+    <text x="24" y="76" class="sans" font-size="13.5" fill="#CBD5E1">Dark-theme analytics platform with glassmorphism, Recharts</text>
+    <text x="24" y="98" class="sans" font-size="13.5" fill="#94A3B8">bar/line/pie visualizations, smart filters &amp; real-time KPIs.</text>
+
+    <!-- Subtle divider -->
+    <line x1="24" y1="132" x2="556" y2="132" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Tech pills -->
+    <rect x="24.0" y="152" width="98.0" height="24" rx="12" fill="#0B1224" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/><text x="73.0" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">Next.js 15</text><rect x="130.0" y="152" width="98.0" height="24" rx="12" fill="#0B1224" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/><text x="179.0" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">TypeScript</text><rect x="236.0" y="152" width="113.2" height="24" rx="12" fill="#0B1224" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/><text x="292.6" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">Tailwind CSS</text><rect x="357.2" y="152" width="82.8" height="24" rx="12" fill="#0B1224" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/><text x="398.6" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E2E8F0">Recharts</text>
+
+    <!-- Border -->
+    <rect x="0.75" y="0.75" width="578.5" height="198.5" rx="15.5" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1.4"/>
+  </g>
+</svg>
