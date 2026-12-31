@@ -88,7 +88,6 @@
   <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/rakshitha-reddyk/rakshitha-reddyk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<sub>Auto-updated every 12 hours via <a href="./.github/workflows/snake.yml">GitHub Actions</a> (<code>Platane/snk</code>).</sub>
 
 </div>
 
